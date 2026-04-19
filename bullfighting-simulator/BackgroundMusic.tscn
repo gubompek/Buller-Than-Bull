@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b3sx45iovebfi"]
+
+[ext_resource type="AudioStream" uid="uid://c65ajsgij0wei" path="res://BeepBox-Song.wav" id="1_syabp"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_syabp")
+autoplay = true
+bus = &"Music"
